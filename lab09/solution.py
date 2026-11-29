@@ -37,3 +37,9 @@ def celsius_to_fahrenheit(values):
     """Перевод всего вектора C → F без цикла."""
     arr = np.asarray(values, dtype=float)
     return (arr * 9 / 5 + 32).tolist()
+
+print(vector_report([0, 3, 6, 9, 12, 15, 18, 21]))
+print(make_hours())          
+print(change_vector([1, 2, 3, 4, 5, 6]))
+print(cap_above([10, 20, 30, 40], 25)) 
+print(celsius_to_fahrenheit([0, 100]))
