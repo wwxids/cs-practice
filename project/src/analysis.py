@@ -6,7 +6,6 @@ from load_data import load_csv
 ROOT = Path(__file__).resolve().parents[1]
 
 def calc_revenue(row):
-    """Revenue for one CSV row: unit price multiplied by quantity."""
     return row["price"] * row["quantity"]
 
 def total_revenue(data):
