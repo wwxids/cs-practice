@@ -6,7 +6,6 @@ DATA_FILE = PROJECT_DIR / "data" / "source.csv"
 REQUIRED_COLUMNS = {"order_id", "order_date", "city", "category", "product", "price", "quantity"}
 
 def load_csv(filepath=DATA_FILE):
-    """Read sales records from CSV and validate the required columns."""
     rows = []
     with open(filepath, "r", encoding="utf-8-sig", newline="") as file:
         reader = csv.DictReader(file)
